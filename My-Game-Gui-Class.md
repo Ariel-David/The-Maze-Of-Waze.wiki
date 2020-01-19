@@ -1,6 +1,9 @@
 In this class all the painting methods take place here.
+
 After updating the graph from json file throu the JSON_UPDATES class,
+
 it draws all the aspects of the game: Robots, fruits, canvas, edges and nodes.
+
 It also shows the current time, score and details of the game.
 
 # Methods:
