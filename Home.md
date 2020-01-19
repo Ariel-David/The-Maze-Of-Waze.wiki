@@ -10,4 +10,6 @@ In Manual mode first of all you need to place the robots on the nodes that you w
 and then in order to move the robots on the graph, you need to press the number of the robot you want to move, and start play!
 try to collect fruits as much as you can before the time is over!
 
+![Untitled2](https://user-images.githubusercontent.com/57994211/72686940-0d758380-3b02-11ea-8237-9379e083c68e.png)
+
 ![Untitled](https://user-images.githubusercontent.com/57994211/72686673-dbfbb880-3aff-11ea-9b2e-3aed3c7213e2.png)
