@@ -4,7 +4,8 @@ This class represent a fruit with 3 params:
 2. int type
 3. Point3D pos
 
-#Methuds:
+# Methods:
+
 `public fruit() `
 	
 `public fruit(int type, double value, Point3D pos) `
